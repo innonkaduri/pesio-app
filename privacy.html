@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>חיטוב 8 — מדיניות פרטיות</title>
+<style>
+  :root { --bg: #0b0b0c; --card: #161618; --line: #2a2a2e; --text: #f5f5f7; --muted: #a1a1a6; --faint: #6e6e73; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Arial, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 72px; }
+  .mark { width: 36px; height: 36px; margin-bottom: 20px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .date { color: var(--faint); font-size: 14px; margin: 0 0 32px; }
+  h2 { font-size: 20px; margin: 36px 0 10px; }
+  p, li { color: var(--muted); }
+  strong { color: var(--text); font-weight: 600; }
+  ul { padding-inline-start: 20px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; margin: 16px 0; }
+  .card p:first-child { margin-top: 0; } .card p:last-child { margin-bottom: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 12px 0; }
+  th, td { text-align: start; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--muted); }
+  th { color: var(--text); font-weight: 600; }
+  code { font: 13px ui-monospace, "SF Mono", Menlo, monospace; color: var(--text); direction: ltr; unicode-bidi: embed; word-break: break-all; }
+  a { color: var(--text); }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 40px; }
+  section[lang="en"] { direction: ltr; text-align: left; }
+  footer { color: var(--faint); font-size: 13px; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+<svg class="mark" viewBox="-60 -60 720 720" aria-hidden="true"><path d="M0,0 H450 A150,150 0 0 1 450,300 H200 Z" fill="#fff"/><path d="M0,300 H200 L400,600 H200 Z" fill="#fff"/></svg>
+<h1>מדיניות פרטיות</h1>
+<p class="date">חיטוב 8 (Pesio) לאייפון · גרסה 1.0.0 · עודכן ב-29 בנובמבר 2026</p>
+
+<div class="card">
+  <p><strong>בקצרה:</strong> כל מה שאתם רושמים באפליקציה נשמר רק באייפון שלכם. אין חשבון, אין שרת שלנו שמקבל את הנתונים, אין פרסומות, אין מעקב ואין כלי אנליטיקה. הדבר היחיד שיוצא מהמכשיר הוא מספר הברקוד של מוצר שסרקתם, כדי למצוא את הערכים התזונתיים שלו במאגר מוצרים ציבורי.</p>
+</div>
+
+<h2>מה נשמר במכשיר</h2>
+<ul>
+  <li>רישומי אוכל (שם, כמות, קלוריות, חלבון, שומן, פחמימות, סיבים ושעה), ארוחות שמורות, מועדפים ו"המוצרים שלי".</li>
+  <li>שקילות ומדידות (משקל, אחוז שומן, היקף מותניים), מים וסימונים בצ'קליסט היומי.</li>
+  <li>היעדים, הגדרות התזכורות וההעדפות שלכם (צבעים, תצוגה).</li>
+  <li>מטמון של מוצרים שנמצאו לפי ברקוד ושל כתובות תמונות המוצר, כדי לא לחפש שוב.</li>
+</ul>
+<p>הנתונים נשמרים באחסון של האפליקציה במכשיר ולא מסונכרנים לשום שירות ענן של האפליקציה. הם נכללים בגיבוי של האייפון (iCloud או מחשב) אם הגיבוי מופעל אצלכם — לפי הגדרות iOS שלכם, לא שלנו.</p>
+
+<h2>מה יוצא מהמכשיר</h2>
+<p>רק כשסורקים ברקוד (או פותחים כרטיס של מוצר עם ברקוד), האפליקציה שולחת את <strong>מספר הברקוד בלבד</strong> לשירותים הבאים. לא נשלחים שם, מזהה מכשיר, מיקום, נתוני בריאות או תמונה מהמצלמה — תמונת המצלמה משמשת רק לזיהוי הברקוד במכשיר, ולא נשמרת ולא נשלחת.</p>
+<table>
+  <tr><th>שירות</th><th>כתובת</th><th>מתי ומה</th></tr>
+  <tr><td>Open Food Facts</td><td><code>world.openfoodfacts.org</code></td><td>ערכים תזונתיים ותמונת מוצר לפי ברקוד.</td></tr>
+  <tr><td>רמי לוי אונליין (קטלוג)</td><td><code>www.rami-levy.co.il</code></td><td>ערכים תזונתיים למוצרים ישראליים (ברקוד שמתחיל ב-729).</td></tr>
+  <tr><td>רמי לוי (שרת תמונות)</td><td><code>img.rami-levy.co.il</code></td><td>תמונת מוצר לפי ברקוד (מוצרים ישראליים).</td></tr>
+  <tr><td>שופרסל אונליין (חיפוש)</td><td><code>www.shufersal.co.il</code></td><td>תמונת מוצר לפי ברקוד, כשלא נמצאה ברמי לוי.</td></tr>
+</table>
+<p>התמונה שנמצאה נטענת מהשרת של אותו מקור (למשל שרת התמונות של Open Food Facts או של הרשת). כמו בכל בקשה באינטרנט, השירותים האלה רואים את כתובת ה-IP של המכשיר ואת הבקשה עצמה, לפי מדיניות הפרטיות שלהם. אנחנו לא מקבלים את הבקשות האלה ולא את התשובות להן.</p>
+<p>הקישורים "מדיניות פרטיות" ו"תמיכה" במסך ההגדרות פותחים את הדפים האלה בדפדפן.</p>
+
+<h2>אפליקציית בריאות (Apple Health)</h2>
+<p>החיבור לאפליקציית בריאות הוא לא חובה, ומתחיל רק כשמאשרים אותו. אפשר לבטל אותו בכל רגע ב: בריאות ← פרופיל ← אפליקציות ← חיטוב 8.</p>
+<ul>
+  <li><strong>קריאה:</strong> משקל, אחוז שומן, מסה רזה, היקף מותניים, צעדים, קלוריות פעילות, קלוריות מנוחה, שינה, דופק במנוחה, אימונים, וקלוריות וחלבון שנרשמו.</li>
+  <li><strong>כתיבה:</strong> קלוריות, חלבון, שומן, פחמימות וסיבים של הארוחות שרושמים, מים, משקל, אחוז שומן, מסה רזה והיקף מותניים.</li>
+</ul>
+<p>נתוני בריאות משמשים רק להצגת ההתקדמות ומאזן הקלוריות בתוך האפליקציה. הם לא נשלחים לשום שרת, לא משמשים לפרסום ולא נמכרים או מועברים לאף אחד.</p>
+
+<h2>מצלמה ותזכורות</h2>
+<p>המצלמה משמשת רק לסריקת ברקוד, ורק כשפותחים את הסורק. התזכורות הן התראות מקומיות שהאייפון מתזמן בעצמו; שום שרת לא שולח אותן.</p>
+
+<h2>מה אין באפליקציה</h2>
+<ul>
+  <li>אין חשבון או הרשמה, ואין איסוף של שם, אימייל או טלפון.</li>
+  <li>אין פרסומות, אין מעקב בין אפליקציות ואתרים, ואין שימוש במזהה הפרסום (IDFA).</li>
+  <li>אין כלי אנליטיקה או דיווח קריסות של צד שלישי.</li>
+  <li>אין מכירה או שיתוף של מידע אישי.</li>
+</ul>
+
+<h2>ייצוא ומחיקה</h2>
+<ul>
+  <li><strong>ייצוא:</strong> הגדרות ← נתונים, גיבוי וייצוא — קובץ CSV או גיבוי מלא ב-JSON. הקובץ נוצר במכשיר ויוצא רק לאן שתבחרו בחלון השיתוף.</li>
+  <li><strong>מחיקה באפליקציה:</strong> הגדרות ← נתונים, גיבוי וייצוא ← "מחק את כל הנתונים" מוחק את רישומי האוכל והמדידות. נתונים שכבר נשמרו באפליקציית בריאות נשארים שם, ואפשר למחוק אותם מאפליקציית בריאות.</li>
+  <li><strong>מחיקה מלאה:</strong> מחיקת האפליקציה מהאייפון מוחקת את כל הנתונים שלה מהמכשיר, כולל יעדים, הגדרות ומטמון.</li>
+</ul>
+<p>מכיוון שאין לנו עותק של הנתונים, אין לנו מה למסור, לתקן או למחוק בשרת — הכול נמצא אצלכם.</p>
+
+<h2>ילדים</h2>
+<p>האפליקציה לא מיועדת לילדים ולא אוספת ביודעין מידע מילדים.</p>
+
+<h2>לא ייעוץ רפואי</h2>
+<p>האפליקציה לא מחליפה ייעוץ רפואי או תזונתי. היעדים והחישובים הם הערכות כלליות.</p>
+
+<h2>שינויים ויצירת קשר</h2>
+<p>אם המדיניות תשתנה, הגרסה המעודכנת תפורסם בדף הזה עם תאריך חדש. שאלות: <a href="mailto:innonkaduri@gmail.com">innonkaduri@gmail.com</a>. מפתח: ינון כדורי (Innon Kaduri).</p>
+
+<hr>
+
+<section lang="en">
+<h1>Privacy Policy</h1>
+<p class="date">חיטוב 8 (Pesio) for iPhone · version 1.0.0 · updated 29 November 2026</p>
+
+<div class="card">
+  <p><strong>In short:</strong> everything you log stays on your iPhone. There is no account, no server of ours that receives your data, no ads, no tracking and no analytics. The only thing that leaves the device is the barcode number of a product you scan, sent to a public product database to look up its nutrition values.</p>
+</div>
+
+<h2>Stored on your device</h2>
+<ul>
+  <li>Food entries (name, amount, calories, protein, fat, carbs, fibre, time), saved meals, favourites and "My products".</li>
+  <li>Weigh-ins and measurements (weight, body fat, waist), water and the daily checklist.</li>
+  <li>Your targets, reminder settings and preferences (colours, display).</li>
+  <li>A cache of products found by barcode and of product image addresses, so they are not looked up again.</li>
+</ul>
+<p>Data is kept in the app's storage on the device and is not synced to any cloud service of the app. It is included in your iPhone backup (iCloud or computer) if you have backups turned on, under your iOS settings.</p>
+
+<h2>What leaves the device</h2>
+<p>Only when you scan a barcode (or open a product card that has one), the app sends <strong>the barcode number only</strong> to the services below. No name, device identifier, location, health data or camera image is sent. The camera image is used on the device to read the barcode and is never saved or sent.</p>
+<table>
+  <tr><th>Service</th><th>Host</th><th>When / what</th></tr>
+  <tr><td>Open Food Facts</td><td><code>world.openfoodfacts.org</code></td><td>Nutrition values and product image by barcode.</td></tr>
+  <tr><td>Rami Levy online (catalogue)</td><td><code>www.rami-levy.co.il</code></td><td>Nutrition values for Israeli products (barcodes starting 729).</td></tr>
+  <tr><td>Rami Levy (image server)</td><td><code>img.rami-levy.co.il</code></td><td>Product image by barcode (Israeli products).</td></tr>
+  <tr><td>Shufersal online (search)</td><td><code>www.shufersal.co.il</code></td><td>Product image by barcode, when Rami Levy has none.</td></tr>
+</table>
+<p>The image found is loaded from that source's own server (for example the Open Food Facts or the retailer's image server). As with any internet request, these services see the device's IP address and the request itself, under their own privacy policies. We do not receive these requests or their answers.</p>
+<p>The "Privacy policy" and "Support" links in Settings open these pages in the browser.</p>
+
+<h2>Apple Health</h2>
+<p>Connecting to Apple Health is optional and starts only when you allow it. You can turn it off at any time in Health → Profile → Apps → חיטוב 8.</p>
+<ul>
+  <li><strong>Read:</strong> weight, body fat %, lean body mass, waist, steps, active energy, resting energy, sleep, resting heart rate, workouts, and logged dietary energy and protein.</li>
+  <li><strong>Write:</strong> dietary energy, protein, fat, carbohydrates and fibre of the meals you log, water, weight, body fat %, lean body mass and waist.</li>
+</ul>
+<p>Health data is used only to show your progress and calorie balance inside the app. It is never sent to any server, never used for advertising, and never sold or shared.</p>
+
+<h2>Camera and reminders</h2>
+<p>The camera is used only to scan barcodes, and only while the scanner is open. Reminders are local notifications scheduled by your iPhone; no server sends them.</p>
+
+<h2>What the app does not do</h2>
+<ul>
+  <li>No account or sign-up; no collection of name, email or phone number.</li>
+  <li>No ads, no tracking across apps and websites, no use of the advertising identifier (IDFA).</li>
+  <li>No third-party analytics or crash-reporting tools.</li>
+  <li>No selling or sharing of personal information.</li>
+</ul>
+
+<h2>Export and deletion</h2>
+<ul>
+  <li><strong>Export:</strong> Settings → Data, backup and export: a CSV file or a full JSON backup. The file is made on the device and goes only where you send it from the share sheet.</li>
+  <li><strong>Delete in the app:</strong> Settings → Data, backup and export → "Delete all data" removes food entries and measurements. Data already saved to Apple Health stays there and can be deleted in the Health app.</li>
+  <li><strong>Delete everything:</strong> deleting the app from your iPhone removes all of its data from the device, including targets, settings and caches.</li>
+</ul>
+<p>Because we hold no copy of your data, there is nothing on a server for us to hand over, correct or delete. It is all on your device.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children and does not knowingly collect information from children.</p>
+
+<h2>Not medical advice</h2>
+<p>The app is not a substitute for medical or dietary advice. Targets and calculations are general estimates.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the updated version will be posted on this page with a new date. Questions: <a href="mailto:innonkaduri@gmail.com">innonkaduri@gmail.com</a>. Developer: Innon Kaduri.</p>
+</section>
+
+<footer>© 2026 Innon Kaduri</footer>
+</main>
+</body>
+</html>
